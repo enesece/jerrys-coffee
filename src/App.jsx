@@ -13,8 +13,6 @@ import Home from "./pages/Home";
 import Beverages from "./pages/Beverages";
 import Patisserie from "./pages/Patisserie";
 
-// Animasyonların çalışması için Routes'u ayrı bir bileşene alıyoruz
-// Çünkü useLocation, Router sarmalayıcısının içinde olmalı.
 const AnimatedRoutes = () => {
   const location = useLocation();
 
@@ -32,7 +30,7 @@ const AnimatedRoutes = () => {
 function App() {
   return (
     <Router>
-      <div className="bg-laribera-cream selection:bg-laribera-teal selection:text-laribera-cream">
+      <div className="bg-jerrys-cream selection:bg-jerrys-teal selection:text-jerrys-cream">
         <Navbar />
 
         <AnimatedRoutes />
